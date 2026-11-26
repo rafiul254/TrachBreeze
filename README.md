@@ -4,7 +4,7 @@
 
 # 🫁 TrachBreeze
 
-## A Low-Cost IoT Sensor Fusion airway microclimate monitor System for Predicting mucus-plugging risk from stoma-level temperature, humidity and air quality —built on ESP32 with on-device machine learning. 
+## A Low-Cost IoT Sensor Fusion airway microclimate monitor System for Predicting mucus-plugging risk from stoma-level temperature, humidity and air quality — built on ESP32 with on-device machine learning. A Edge-AI microclimate guardian for tracheostomy patients 
 
 *Gentle, well-conditioned air for every breath.*
 
@@ -285,7 +285,7 @@ Released under the **MIT License** (see [LICENSE](LICENSE)). Bundled libraries i
 ## 🙏 Acknowledgements
 [PlatformIO](https://platformio.org/) · [Arduino-ESP32](https://github.com/espressif/arduino-esp32) · [Adafruit GFX / ST7735 / BusIO / Unified Sensor](https://github.com/adafruit) · [DHT sensor library](https://github.com/adafruit/DHT-sensor-library) · [Rob Tillaart's SHT2x](https://github.com/RobTillaart/SHT2x) · scikit-learn
 
-## 👤 Author
+## 👤 Developed By
 **Rafiul Islam** · IoT & Robotics Engineering, University of Frontier Technology, Bangladesh (UFTB)  
 Contact: rafuulislam2004@gmail.com
 
