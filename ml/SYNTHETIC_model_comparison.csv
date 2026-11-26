@@ -1,0 +1,6 @@
+data_source,model,accuracy,precision_w,recall_w,f1_weighted,f1_macro,danger_recall,cv5_f1_weighted
+SYNTHETIC,Random Forest,0.812,0.862,0.812,0.827,0.67,0.472,0.883
+SYNTHETIC,SVM (RBF),0.813,0.869,0.813,0.831,0.699,0.596,0.871
+SYNTHETIC,KNN (k=5),0.835,0.821,0.835,0.825,0.595,0.326,0.879
+SYNTHETIC,Decision Tree,0.796,0.843,0.796,0.813,0.661,0.539,0.865
+SYNTHETIC,Threshold rule (baseline),0.795,0.768,0.795,0.78,0.481,0.247,
